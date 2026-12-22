@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EduTrack is a simple student study planner prototype.">
+  <title>EduTrack — Student Study Planner</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="EduTrack home"><span class="brand-mark">E</span> EduTrack</a>
+    <span class="prototype-tag">STUDENT WORKSPACE</span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">YOUR LEARNING, ORGANIZED</p>
+        <h1>Make progress, <span>one day at a time.</span></h1>
+        <p class="subheading">Plan your study sessions, keep track of assignments, and build consistent habits.</p>
+      </div>
+      <div class="date-card">
+        <span class="date-label">TODAY</span>
+        <strong id="today-date">—</strong>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Study overview">
+      <article class="stat-card"><span class="stat-icon purple">◷</span><div><p>Study sessions</p><strong id="session-count">0</strong><small>completed</small></div></article>
+      <article class="stat-card"><span class="stat-icon green">✓</span><div><p>Tasks completed</p><strong id="completed-count">0</strong><small>this workspace</small></div></article>
+      <article class="stat-card"><span class="stat-icon orange">◎</span><div><p>Pending tasks</p><strong id="pending-count">0</strong><small>to work on</small></div></article>
+    </section>
+
+    <section class="content-grid">
+      <div class="panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">STAY ON TRACK</p><h2>Study tasks</h2></div>
+          <span class="counter" id="task-counter">0 tasks</span>
+        </div>
+        <form id="task-form" class="task-form">
+          <label class="sr-only" for="task-input">New study task</label>
+          <input id="task-input" maxlength="90" placeholder="Add a task (e.g. Review algebra)" required>
+          <button type="submit">Add task</button>
+        </form>
+        <ul id="task-list" class="task-list" aria-live="polite"></ul>
+        <p id="empty-state" class="empty-state">No tasks yet. Add your first study task above.</p>
+      </div>
+
+      <aside class="panel progress-panel">
+        <p class="eyebrow">YOUR CONSISTENCY</p>
+        <h2>Task progress</h2>
+        <div class="progress-ring" id="progress-ring"><div><strong id="progress-value">0%</strong><span>completed</span></div></div>
+        <p class="progress-caption" id="progress-caption">Every completed task is a step forward.</p>
+        <div class="legend"><span><i class="dot done"></i>Completed</span><span><i class="dot remaining"></i>Remaining</span></div>
+      </aside>
+    </section>
+
+    <section class="panel focus-panel">
+      <div><p class="eyebrow">A SMALL REMINDER</p><h2>Consistency beats cramming.</h2><p>Choose one achievable task, give it your attention, and come back tomorrow.</p></div>
+      <div class="focus-symbol" aria-hidden="true">✦</div>
+    </section>
+    <footer>EduTrack prototype · Your tasks are saved locally in this browser.</footer>
+  </main>
+</body>
+</html>
